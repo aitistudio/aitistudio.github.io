@@ -348,66 +348,64 @@ kebesaran-Nya bagi orang-orang yang berfikir."
     </section>
 
     <section id="galeri" class="relative py-24 bg-[url('asset/bg-profil.jpg')] bg-cover bg-top bg-no-repeat overflow-hidden min-h-screen">
-        <div class="container mx-auto px-8 relative z-10 max-w-3xl">
-            <div class="text-center mb-12">
-                <h2 class="text-5xl md:text-6xl font-pengantin-script text-[#B33246] drop-shadow-sm [text-shadow:_3px_3px_0_#fff,_-3px_-3px_0_#fff,_3px_-3px_0_#fff,_-3px_3px_0_#fff]">Wedding Gallery</h2>
-            </div>
-
-            <div class="columns-2 gap-4 space-y-4">
-                <div class="break-inside-avoid rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(0)">
-                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
-                    <img src="asset/foto1.jpg" class="w-full h-auto object-cover" alt="Galeri 1">
-                </div>
-				<div class="break-inside-avoid rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(1)">
-                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
-                    <img src="asset/foto2.jpg" class="w-full h-auto object-cover" alt="Galeri 2">
-                </div>
-				<div class="break-inside-avoid rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(2)">
-                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
-                    <img src="asset/foto3.jpg" class="w-full h-auto object-cover" alt="Galeri 3">
-                </div>
-				<div class="break-inside-avoid rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(3)">
-                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
-                    <img src="asset/foto4.jpg" class="w-full h-auto object-cover" alt="Galeri 4">
-                </div>
-				<div class="break-inside-avoid rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(4)">
-                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
-                    <img src="asset/foto5.jpg" class="w-full h-auto object-cover" alt="Galeri 5">
-                </div>
-				<div class="break-inside-avoid rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(5)">
-                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
-                    <img src="asset/foto6.jpg" class="w-full h-auto object-cover" alt="Galeri 6">
-                </div>
-				<div class="break-inside-avoid rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(5)">
-                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
-                    <img src="asset/foto7.jpg" class="w-full h-auto object-cover" alt="Galeri 7">
-                </div>
-				<div class="break-inside-avoid rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(5)">
-                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
-                    <img src="asset/foto8.jpg" class="w-full h-auto object-cover" alt="Galeri 8">
-                </div>
-				<div class="break-inside-avoid rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(5)">
-                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
-                    <img src="asset/foto9.jpg" class="w-full h-auto object-cover" alt="Galeri 9">
-                </div>
-				<div class="break-inside-avoid rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(5)">
-                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
-                    <img src="asset/foto10.jpg" class="w-full h-auto object-cover" alt="Galeri 10">
-                </div>
-            </div>
-			<div class="hidden col-span-2 max-w-[50%] mx-auto w-full break-inside-avoid rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(6)">
-				<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
-				<img src="asset/foto7.jpg" class="w-full h-auto object-cover" alt="Galeri 7">
-				</div>
+    <div class="container mx-auto px-8 relative z-10 max-w-3xl">
+        <div class="text-center mb-12">
+            <h2 class="text-5xl md:text-6xl font-pengantin-script text-[#B33246] drop-shadow-sm [text-shadow:_3px_3px_0_#fff,_-3px_-3px_0_#fff,_3px_-3px_0_#fff,_-3px_3px_0_#fff]">Wedding Gallery</h2>
         </div>
-    </section>
+
+        <!-- Diubah dari columns-2 menjadi grid grid-cols-2 -->
+        <div class="grid grid-cols-2 gap-4 items-start">
+            <div class="rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(0)">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
+                <img src="asset/foto1.jpg" class="w-full h-auto object-cover" alt="Galeri 1">
+            </div>
+            <div class="rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(1)">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
+                <img src="asset/foto2.jpg" class="w-full h-auto object-cover" alt="Galeri 2">
+            </div>
+            <div class="rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(2)">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
+                <img src="asset/foto3.jpg" class="w-full h-auto object-cover" alt="Galeri 3">
+            </div>
+            <div class="rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(3)">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
+                <img src="asset/foto4.jpg" class="w-full h-auto object-cover" alt="Galeri 4">
+            </div>
+            <div class="rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(4)">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
+                <img src="asset/foto5.jpg" class="w-full h-auto object-cover" alt="Galeri 5">
+            </div>
+            <div class="rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(5)">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
+                <img src="asset/foto6.jpg" class="w-full h-auto object-cover" alt="Galeri 6">
+            </div>
+            <div class="rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(6)">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
+                <img src="asset/foto7.jpg" class="w-full h-auto object-cover" alt="Galeri 7">
+            </div>
+            <div class="rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(7)">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
+                <img src="asset/foto8.jpg" class="w-full h-auto object-cover" alt="Galeri 8">
+            </div>
+            <div class="rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(8)">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
+                <img src="asset/foto9.jpg" class="w-full h-auto object-cover" alt="Galeri 9">
+            </div>
+            <div class="rounded-[20px] overflow-hidden border-2 border-[#FFABB8] cursor-pointer relative group" onclick="bukaLightbox(9)">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
+                <img src="asset/foto10.jpg" class="w-full h-auto object-cover" alt="Galeri 10">
+            </div>
+        </div>
+    </div>
+</section>
+
 
     <section id="gift" class="relative py-24 bg-[url('asset/bg.jpg')] bg-cover bg-top bg-no-repeat overflow-hidden min-h-screen">
         <div class="container mx-auto px-6 relative z-10 max-w-xl text-center flex flex-col justify-center min-h-full">
             <div class="reveal mb-10">
                 <div class="flex flex-col items-center mb-4 reveal z-10">
         <div class="relative w-40 h-52 md:w-56 md:h-72 rounded-t-[100px] border-[4px] border-[#FFABB8] shadow-2xl overflow-hidden z-20 mb-6 animate-pulse-slow">
-            <img src="asset/foto5.jpg" class="w-full h-auto object-contain relative z-10 scale-[1.3]" alt="Foto Mempelai">                        
+            <img src="asset/foto7.jpg" class="w-full h-auto object-contain relative z-10 scale-[1.3]" alt="Foto Mempelai">                        
         </div>
       </div>
 
@@ -619,7 +617,7 @@ kebesaran-Nya bagi orang-orang yang berfikir."
             <div class="relative flex items-center justify-center mb-6 reveal">
                 <!-- Foto Arched Frame -->
                 <div class="relative w-40 h-52 md:w-72 rounded-t-[100px] border-[4px] border-[#FFABB8] shadow-2xl overflow-hidden z-20 MB-6">
-                    <img src="asset/foto3.jpg" class="w-full h-full object-cover object-bottom scale-150" alt="Foto Mempelai">
+                    <img src="asset/foto2.jpg" class="w-full h-full object-cover object-bottom scale-150" alt="Foto Mempelai">
                 </div>
 				</div>
 	<div class="z-10 text-center px-6 max-w-2xl w-full">
