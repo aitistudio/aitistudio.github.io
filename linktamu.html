@@ -62,7 +62,7 @@
         
         <div class="bg-white dark:bg-stone-800 p-6 rounded-2xl shadow-sm border border-stone-200 dark:border-stone-700 transition-colors duration-300">
             <h2 class="text-sm font-bold uppercase tracking-widest mb-1 dark:text-stone-100">LINK UNDANGAN KAMU</h2>
-            <p id="display-url" class="text-blue-600 dark:text-blue-400 font-medium break-all">https://aitistudio.github.io/nama-pengantin</p>
+            <p id="display-url" class="text-blue-600 dark:text-blue-400 font-medium break-all">https://aitidesign.my.id/nama-pengantin</p>
             <p class="text-xs text-stone-400 dark:text-stone-500 mt-2"><i class="fa-solid fa-circle-info mr-1"></i>URL ini otomatis menyesuaikan dari link generator kamu</p>
         </div>
 
@@ -187,7 +187,7 @@
         // --- 1. SETTING URL DINAMIS ---
         const urlParams = new URLSearchParams(window.location.search);
         let idUndangan = urlParams.get('id') || 'nama-pengantin'; 
-        let baseUrl = `https://aitistudio.github.io/${idUndangan}/`;
+        let baseUrl = `https://aitidesign.my.id/${idUndangan}/`;
         document.getElementById('display-url').innerText = baseUrl;
 
         // --- 2. DATABASE TEMPLATE ---
